@@ -1,0 +1,537 @@
+[
+    {
+        "text": "RFP  - سامانه هوشمند تولید اسلاید تعاملی فارسی و دوزبانه",
+        "level": 0,
+        "type": "Title",
+        "subsections": [
+            {
+                "text": "عنوان پروژه",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "طراحی و توسعه سامانه هوشمند تولید، طراحی و ویرایش اسلایدهای تعاملی فارسی و دوزبانه با خروجی استاندارد Microsoft PowerPoint (PPTX) و قابلیت اجرا به‌صورت آفلاین.",
+                        "is_bullet": false
+                    }
+                ]
+            },
+            {
+                "text": "هدف نهایی پروژه",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "توسعه سامانه‌ای مشابه Gamma و Tome با تمرکز بر زبان فارسی که بتواند از ورودی‌های مختلف شامل  Word، PDF،  PowerPoint و متن خام، اسلایدهای حرفه‌ای، قابل ویرایش و تعاملی تولید نماید.",
+                        "is_bullet": false
+                    },
+                    {
+                        "text": "محصول نهایی باید:",
+                        "is_bullet": false
+                    },
+                    {
+                        "text": "خروجی استاندارد PPTX تولید کند.",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تمامی اجزای اسلاید قابل ویرایش باشند.",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "از زبان فارسی، انگلیسی و محتوای ترکیبی فارسی-انگلیسی پشتیبانی کامل نماید.",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "قابلیت استفاده از مدل‌های ابری و مدل‌های محلی (Local Models) را داشته باشد.",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "امکان تولید یا پیشنهاد تصویر برای هر اسلاید را فراهم کند.",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "امکان استفاده از مدل‌های تولید تصویر و ویرایش تصویر نظیر Nano Banana و مدل‌های مشابه را در فرآیند تولید اسلاید فراهم نماید.",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "شرح مسئله",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [
+                    {
+                        "text": "اهداف فاز اول (امکان‌سنجی، طراحی و اثبات فناوری)",
+                        "level": 2,
+                        "type": "Heading 2",
+                        "subsections": [],
+                        "bullets": []
+                    },
+                    {
+                        "text": "1  مطالعات بازار و امکان‌سنجی تجاری",
+                        "level": 2,
+                        "type": "Heading 2",
+                        "subsections": [],
+                        "bullets": [
+                            {
+                                "text": "بررسی بازار دانشگاهی، آموزشی و سازمانی ایران",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "تحلیل ابزارهای مشابه جهانی",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "بررسی نیازهای کاربران فارسی‌زبان",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "تحلیل مدل‌های درآمدی و تجاری‌سازی",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "ارزیابی مزیت رقابتی محصول در بازار داخلی و منطقه‌ای",
+                                "is_bullet": true
+                            }
+                        ]
+                    }
+                ],
+                "bullets": [
+                    {
+                        "text": "ابزارهای موجود تولید اسلاید عمدتاً برای زبان انگلیسی طراحی شده‌اند و در پردازش زبان فارسی، ترکیب متون فارسی و انگلیسی، رعایت راست‌به‌چپ، انتخاب چیدمان مناسب و تولید اسلایدهای حرفه‌ای با محدودیت‌های جدی مواجه هستند.",
+                        "is_bullet": false
+                    },
+                    {
+                        "text": "همچنین بسیاری از راهکارهای موجود وابستگی کامل به سرویس‌های ابری داشته و امکان استقرار آفلاین در سازمان‌ها، دانشگاه‌ها و مراکز حساس را ندارند.",
+                        "is_bullet": false
+                    },
+                    {
+                        "text": "هدف این پروژه ایجاد زیرساختی بومی برای تولید خودکار اسلایدهای حرفه‌ای و کاملاً قابل ویرایش در محیط PowerPoint است.",
+                        "is_bullet": false
+                    }
+                ]
+            },
+            {
+                "text": "2امکان‌سنجی فنی",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "بررسی قابلیت پیاده‌سازی اجزای اصلی سامانه:",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تبدیل Word / PDF / متن به Presentation",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "بازطراحی و بهبود اسلایدهای موجود",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تولید ساختار منطقی ارائه",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تولید Layout و Template",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تولید نمودارها و جداول",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "پشتیبانی کامل از استقرار ابری و مدل‌های محلی",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "پشتیبانی از زبان فارسی، انگلیسی و ترکیبی",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "3 طراحی سیستم",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "طراحی معماری کلان شامل:",
+                        "is_bullet": false
+                    },
+                    {
+                        "text": "لایه دریافت و تحلیل اسناد",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "لایه استخراج و ساختاردهی محتوا",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "لایه برنامه‌ریزی ارائه (Presentation Planning)",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "لایه طراحی و چیدمان اسلاید (Slide Layout Engine)",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "لایه تولید تصویر و محتوای بصری",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "لایه تولید فایل PowerPoint (PPTX Engine)",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "لایه ویرایش و بازتولید اسلاید",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "لایه اتصال به مدل‌های ابری و محلی",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "سازگاری با قالب‌های سازمانی:",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [
+                    {
+                        "text": "پشتیبانی کامل از PowerPoint Master Slides",
+                        "level": 2,
+                        "type": "Heading 2",
+                        "subsections": [],
+                        "bullets": []
+                    },
+                    {
+                        "text": "امکان استفاده از Templateهای اختصاصی دانشگاه‌ها و شرکت‌ها",
+                        "level": 2,
+                        "type": "Heading 2",
+                        "subsections": [],
+                        "bullets": [
+                            {
+                                "text": "قابلیت تشخیص و اعمال خودکار:",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "لوگو سازمان",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "رنگ سازمانی (Brand Colors)",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "فونت‌های اختصاصی",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "ساختار اسلایدهای استاندارد هر سازمان",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "امکان تعریف Template Engine برای تولید خروجی بر اساس قالب‌های مختلف",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "قابلیت تبدیل یک سند خام به اسلاید مطابق هویت بصری سازمانی",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "حفظ کامل ویرایش‌پذیری عناصر در خروجی نهایی PPTX",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "این ماژول باید به‌گونه‌ای طراحی شود که در فاز نهایی بتوان:",
+                                "is_bullet": false
+                            },
+                            {
+                                "text": "برای هر سازمان یک «پروفایل قالب (Template Profile)» تعریف کرد",
+                                "is_bullet": true
+                            },
+                            {
+                                "text": "و سیستم به‌صورت خودکار خروجی را مطابق آن تولید کند",
+                                "is_bullet": true
+                            }
+                        ]
+                    },
+                    {
+                        "text": "4 اثبات فناوری (Proof of Technology)",
+                        "level": 2,
+                        "type": "Heading 2",
+                        "subsections": [],
+                        "bullets": [
+                            {
+                                "text": "تیم باید امکان‌پذیری فناوری‌های کلیدی زیر را به‌صورت عملی اثبات نماید:",
+                                "is_bullet": false
+                            }
+                        ]
+                    }
+                ],
+                "bullets": [
+                    {
+                        "text": "سیستم باید دارای یک ماژول مستقل برای مدیریت قالب‌های سازمانی باشد که شامل موارد زیر است:",
+                        "is_bullet": false
+                    }
+                ]
+            },
+            {
+                "text": "تولید اسلاید از اسناد",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "Word → PPTX",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "PDF → PPTX",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "Text → PPTX",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "تولید فایل PowerPoint واقعی",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "تولید PPTX استاندارد و قابل ویرایش",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "عدم استفاده از تصویر به‌جای اجزای اسلاید",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "زبان و محتوا",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "پشتیبانی کامل از فارسی (RTL)",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "پشتیبانی از محتوای ترکیبی فارسی/انگلیسی",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "تولید محتوای بصری",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "پیشنهاد تصویر برای هر اسلاید",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "بررسی استفاده از مدل‌های تولید تصویر (مثل Nano Banana)",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "استفاده از تصاویر وب در صورت نیاز",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "طراحی تعاملی",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "اسلایدهای کاملاً قابل ویرایش",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "نمودارها و دیاگرام‌های editable",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "ساختارهای چندمرحله‌ای و قابل Navigation",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "خروجی‌های مورد انتظار فاز اول",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "گزارش مطالعات بازار",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "گزارش امکان‌سنجی فنی",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "طراحی معماری سامانه",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "طراحی ماژول Template System",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "گزارش اثبات فناوری",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "نمونه اولیه (PoC)",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "طراحی MVP",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "برآورد منابع، زمان و هزینه",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "مسیر توسعه آتی پروژه",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": []
+            },
+            {
+                "text": "فاز دوم: توسعه MVP",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "تولید اسلاید از Word و PDF",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تولید PPTX قابل ویرایش",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "طراحی خودکار اسلاید فارسی",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "پیشنهاد تصویر برای اسلایدها",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "پشتیبانی از Templateهای اولیه",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "اتصال به مدل‌های ابری",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "فاز سوم: توسعه محصول نهایی",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "استقرار کامل آفلاین",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "پشتیبانی از مدل‌های محلی",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "سیستم کامل Template & Branding Engine",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تولید حرفه‌ای اسلایدهای فارسی و دوزبانه",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "تولید نمودار، اینفوگرافیک و دیاگرام",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "اتصال به مدل‌های تولید تصویر (Nano Banana,…)",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "بازطراحی و بهبود خودکار اسلایدهای موجود",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "قابلیت تعامل پیشرفته داخل PPT",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "آماده‌سازی برای تجاری‌سازی",
+                        "is_bullet": true
+                    }
+                ]
+            },
+            {
+                "text": "معیارهای ارزیابی پیشنهادها",
+                "level": 1,
+                "type": "Heading 1",
+                "subsections": [],
+                "bullets": [
+                    {
+                        "text": "کیفیت طراحی معماری",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "توان تولید PPTX واقعی و قابل ویرایش",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "کیفیت پشتیبانی فارسی و RTL",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "توان پیاده‌سازی Template Engine",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "کیفیت اثبات فناوری",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "قابلیت توسعه به MVP و محصول نهایی",
+                        "is_bullet": true
+                    },
+                    {
+                        "text": "بلوغ در طراحی سیستم‌های مولد (Generative Systems)",
+                        "is_bullet": true
+                    }
+                ]
+            }
+        ],
+        "bullets": []
+    }
+]
