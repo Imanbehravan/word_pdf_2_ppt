@@ -1,0 +1,1855 @@
+{
+  "presentation": {
+    "presentation_title": "Document",
+    "presentation_level": 0,
+    "root_type": "section"
+  },
+  "slides": [
+    {
+      "slide_id": "slide_0001",
+      "section_id": "12d3cad4-ee31-4ad8-b232-0ebd5fdbad65",
+      "section_title": "1. مقدمه و بیان مسئله",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "1. مقدمه و بیان مسئله",
+      "content": {
+        "text": "در حال حاضر، تفسیر تصاویر رادیولوژی فرایندی کاملاً متکی بر تخصص فردی پزشک رادیولوژیست است. این روش سنتی در مواجهه با حجم بالای مراجعات، با چالش‌های جدی نظیر خستگی مفرط کادر درمانی، خطای انسانی در تشخیص آسیب‌های بسیار ظریف (مانند ترک‌های مویی) و تأخیر در روند تشخیص مواجه است. به‌ویژه در مناطق کم‌برخوردار که با کمبود دسترسی به متخصصین رادیولوژی روبرو هستند، این محدودیت‌ها منجر به کاهش کیفیت مراقبت‌های درمانی و طولانی‌تر شدن پروسه درمان بیماران می‌گردد.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 1,
+        "paragraph_index": 1,
+        "block_index": 1,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0002",
+      "section_id": "12d3cad4-ee31-4ad8-b232-0ebd5fdbad65",
+      "section_title": "1. مقدمه و بیان مسئله",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "1. مقدمه و بیان مسئله",
+      "content": {
+        "text": "از سوی دیگر، نیاز مبرم به ابزارهای کمک‌تشخیصی جهت کاهش بار کاری پزشکان و افزایش ضریب اطمینان در تشخیص شکستگی‌های استخوانی احساس می‌شود. توسعه یک سامانه هوشمند که بتواند با تحلیل سریع و دقیقِ تصاویر پزشکی، نه‌تنها وجود شکستگی را تشخیص دهد، بلکه محل دقیق آن را نیز مشخص کند، می‌تواند خلأ موجود را پر کرده و با ارائه یک لایه حفاظتی در برابر خطا، فرآیند تشخیص را از یک مسیر کاملاً دستی به یک فرایند هوشمند و مبتنی بر داده تبدیل نماید.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 2,
+        "paragraph_index": 2,
+        "block_index": 2,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0003",
+      "section_id": "99f72803-e835-43c1-a55f-109130978f38",
+      "section_title": "2. اهداف پروژه",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "2. اهداف پروژه",
+      "content": {
+        "text": "هدف اصلی این پروژه، طراحی، توسعه و پیاده‌سازی یک سامانه هوشمند مبتنی بر هوش مصنوعی است که قادر باشد به‌صورت خودکار و در لحظه، وجود شکستگی در تصاویر رادیولوژی را شناسایی کرده و محل دقیق آسیب را با دقت بالینی بالا تعیین نماید. اهداف عملیاتی این پروژه به شرح زیر است:",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 4,
+        "paragraph_index": 4,
+        "block_index": 4,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0004",
+      "section_id": "99f72803-e835-43c1-a55f-109130978f38",
+      "section_title": "2. اهداف پروژه",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "2. اهداف پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "افزایش سرعت و دقت تشخیص: خودکارسازی شناسایی موارد مشکوک جهت کاهش خطای انسانی و افزایش سرعت روند تفسیر تصاویر برای پزشکان."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 5,
+        "paragraph_index": 5,
+        "block_index": 5,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0005",
+      "section_id": "99f72803-e835-43c1-a55f-109130978f38",
+      "section_title": "2. اهداف پروژه",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "2. اهداف پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مکان‌یابی دقیق آسیب: ارائه خروجی‌های بصری دقیق جهت مشخص کردن ناحیه شکستگی، به منظور تسهیل در تصمیم‌گیری پزشک."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 6,
+        "paragraph_index": 6,
+        "block_index": 6,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0006",
+      "section_id": "99f72803-e835-43c1-a55f-109130978f38",
+      "section_title": "2. اهداف پروژه",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "2. اهداف پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "توسعه سامانه تحت وب کاربرپسند: طراحی یک رابط کاربری ساده برای پزشکان جهت آپلود تصاویر و دریافت نتایج تحلیلی در کوتاه‌ترین زمان ممکن."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 7,
+        "paragraph_index": 7,
+        "block_index": 7,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0007",
+      "section_id": "99f72803-e835-43c1-a55f-109130978f38",
+      "section_title": "2. اهداف پروژه",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "2. اهداف پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "بهینه‌سازی فنی و انتخاب مدل: ارزیابی و مقایسه مدل‌های مختلف هوش مصنوعی برای دسترسی به تعادل بهینه بین «دقت بالا» و «سرعت پردازش مناسب»."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 8,
+        "paragraph_index": 8,
+        "block_index": 8,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0008",
+      "section_id": "99f72803-e835-43c1-a55f-109130978f38",
+      "section_title": "2. اهداف پروژه",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "2. اهداف پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "ارتقای زیرساخت آموزشی و بالینی: فراهم‌سازی بستری برای کمک به آموزش بهتر دانشجویان پزشکی و ایجاد راهکاری برای دسترسی عادلانه‌تر به خدمات تشخیص در مناطق کم‌برخوردار."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 9,
+        "paragraph_index": 9,
+        "block_index": 9,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0009",
+      "section_id": "6f0f2ef9-e63c-4729-a09d-f6fe710bc804",
+      "section_title": "3. متدولوژی و رویکرد فنی (بخش مدل)",
+      "section_level": 1,
+      "slide_type": "image",
+      "title": "3. متدولوژی و رویکرد فنی (بخش مدل)",
+      "content": {
+        "text": "",
+        "bullets": [],
+        "image": {
+          "image_id": "rId9",
+          "filename": "rId9.png",
+          "path": "assets/images/rId9.png",
+          "content_type": "image/png",
+          "caption": "شکل 1- رویکرد فنی در مسیر توسعه ی مدل"
+        },
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 17,
+        "paragraph_index": 17,
+        "block_index": 17,
+        "item_type": "image"
+      }
+    },
+    {
+      "slide_id": "slide_0010",
+      "section_id": "6f0f2ef9-e63c-4729-a09d-f6fe710bc804",
+      "section_title": "3. متدولوژی و رویکرد فنی (بخش مدل)",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "3. متدولوژی و رویکرد فنی (بخش مدل)",
+      "content": {
+        "text": "توسعه مدل هوش مصنوعی در این پروژه بر پایه یک استراتژی ارزیابی سیستماتیک و پله‌ای بنا شده است. این رویکرد تضمین می‌کند که خروجی نهایی، توازنی بهینه میان دقت بالینی و کارایی عملیاتی داشته باشد. مراحل اجرایی به شرح زیر است:",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 19,
+        "paragraph_index": 19,
+        "block_index": 19,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0011",
+      "section_id": "0f967bfb-4dd5-44d6-85c1-bb7696e18f7e",
+      "section_title": "آماده‌سازی و مهندسی داده:",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "آماده‌سازی و مهندسی داده:",
+      "content": {
+        "text": "ابتدا داده‌های تصاویر پزشکی (DICOM/PNG) جمع‌آوری و برای حذف نویز و استانداردسازی کیفیت (نرمال‌سازی کنتراست و رزولوشن) پردازش می‌شوند. در مرحله بعد، برچسب‌گذاری تصاویر توسط رادیولوژیست‌ها انجام می‌شود که شامل تعیین کادرهای محدودکننده برای تشخیص و ایجاد ماسک‌های پیکسل‌به‌پیکسل برای تعیین دقیقِ هندسه شکستگی است.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 21,
+        "paragraph_index": 21,
+        "block_index": 21,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0012",
+      "section_id": "fcddfb03-c9e9-422b-9b61-fb003c31f013",
+      "section_title": "فازبندی ارزیابی مدل‌ها:",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "فازبندی ارزیابی مدل‌ها:",
+      "content": {
+        "text": "برای انتخاب بهترین مدل، فرآیند ارزیابی در سه سطحِ پیچیدگی انجام خواهد شد:",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 23,
+        "paragraph_index": 23,
+        "block_index": 23,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0013",
+      "section_id": "fcddfb03-c9e9-422b-9b61-fb003c31f013",
+      "section_title": "فازبندی ارزیابی مدل‌ها:",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "فازبندی ارزیابی مدل‌ها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "سطح ۱ (مدل‌های سریع - One-Stage): استفاده از مدل‌های خانواده YOLO (مانند YOLOv11) که به دلیل معماری «تک‌مرحله‌ای»، برای تشخیص سریع و تعیین موقعیت کلی آسیب در اورژانس‌ها ایده‌آل هستند. در این مرحله دقت تشخیص در شرایط سرعت بالا (High-throughput) سنجیده می‌شود."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 24,
+        "paragraph_index": 24,
+        "block_index": 24,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0014",
+      "section_id": "fcddfb03-c9e9-422b-9b61-fb003c31f013",
+      "section_title": "فازبندی ارزیابی مدل‌ها:",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "فازبندی ارزیابی مدل‌ها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "سطح ۲ (مدل‌های دقیق - Two-Stage & Segmentation): بهره‌گیری از مدل‌هایی نظیر Mask R-CNN و یا معماری‌های اختصاصی پزشکی مانند U-Net++. این مدل‌ها به دلیل تواناییِ تفکیک دقیق بافت استخوان از شکستگی، برای تشخیص آسیب‌های ظریف (مانند ترک‌های مویی) مورد تست قرار می‌گیرند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 25,
+        "paragraph_index": 25,
+        "block_index": 25,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0015",
+      "section_id": "fcddfb03-c9e9-422b-9b61-fb003c31f013",
+      "section_title": "فازبندی ارزیابی مدل‌ها:",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "فازبندی ارزیابی مدل‌ها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "سطح ۳ (مدل‌های پیشرفته - Transformers): ارزیابی مدل‌های مبتنی بر Vision Transformers (مانند Swin Transformer) که با نگاه جامع به تصویر، ارتباطات پیچیده بافت استخوان را بهتر از مدل‌های CNN سنتی درک می‌کنند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 26,
+        "paragraph_index": 26,
+        "block_index": 26,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0016",
+      "section_id": "57826194-057f-40eb-b6ba-a5b7e983acba",
+      "section_title": "معیارهای ارزیابی (Metrics):",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "معیارهای ارزیابی (Metrics):",
+      "content": {
+        "text": "تمامی مدل‌ها در یک محیط یکسان (Environment) با معیارهای زیر مقایسه می‌شوند:",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 28,
+        "paragraph_index": 28,
+        "block_index": 28,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0017",
+      "section_id": "57826194-057f-40eb-b6ba-a5b7e983acba",
+      "section_title": "معیارهای ارزیابی (Metrics):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "معیارهای ارزیابی (Metrics):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "شاخص‌های دقت: mAP (mean Average Precision) برای ارزیابی کادرها و IoU  برای سنجش کیفیت ماسک‌های بخش‌بندی شده."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 29,
+        "paragraph_index": 29,
+        "block_index": 29,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0018",
+      "section_id": "57826194-057f-40eb-b6ba-a5b7e983acba",
+      "section_title": "معیارهای ارزیابی (Metrics):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "معیارهای ارزیابی (Metrics):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "شاخص‌های کارایی: Inference Time (زمان محاسبه بر حسب میلی‌ثانیه) و تعداد پارامترهای مدل (جهت مدیریت مصرف حافظه)."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 30,
+        "paragraph_index": 30,
+        "block_index": 30,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0019",
+      "section_id": "57826194-057f-40eb-b6ba-a5b7e983acba",
+      "section_title": "معیارهای ارزیابی (Metrics):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "معیارهای ارزیابی (Metrics):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "شاخص‌های بالینی: نرخ مثبت کاذب و منفی کاذب؛ چرا که در تشخیص پزشکی، به حداقل رساندن منفی کاذب (عدم تشخیص شکستگیِ موجود) اولویت مطلق دارد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 31,
+        "paragraph_index": 31,
+        "block_index": 31,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0020",
+      "section_id": "c7d943ad-c7e2-419d-983d-64272864909f",
+      "section_title": "استراتژی نهایی‌سازی:",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "استراتژی نهایی‌سازی:",
+      "content": {
+        "text": "پس از ثبت نتایجِ بنچمارک، نمودار «ترید-آف» دقت و سرعت ترسیم خواهد شد. مدل منتخب، بر اساس نقطه‌ای انتخاب می‌شود که ضمن داشتن دقت مورد تایید رادیولوژیست، با زیرساخت‌های سروری موجود بیشترین سازگاری را داشته باشد. این مدل سپس وارد مرحله Fine-tuning نهایی بر روی کل دیتاست می‌گردد تا برای پیاده‌سازی در سامانه وب آماده شود.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 33,
+        "paragraph_index": 33,
+        "block_index": 33,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0021",
+      "section_id": "a4e357c1-e50d-4a1b-bf6e-19a18f78ad4c",
+      "section_title": "4. معماری سامانه تحت وب",
+      "section_level": 1,
+      "slide_type": "image",
+      "title": "4. معماری سامانه تحت وب",
+      "content": {
+        "text": "",
+        "bullets": [],
+        "image": {
+          "image_id": "rId10",
+          "filename": "rId10.png",
+          "path": "assets/images/rId10.png",
+          "content_type": "image/png",
+          "caption": "شکل 2- معماری سامانه ی پیشنهادی"
+        },
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 35,
+        "paragraph_index": 35,
+        "block_index": 35,
+        "item_type": "image"
+      }
+    },
+    {
+      "slide_id": "slide_0022",
+      "section_id": "a4e357c1-e50d-4a1b-bf6e-19a18f78ad4c",
+      "section_title": "4. معماری سامانه تحت وب",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "4. معماری سامانه تحت وب",
+      "content": {
+        "text": "این سامانه بر پایه معماری مدرنِ میکروسرویس (Microservices-based Architecture) طراحی شده است تا پایداری، امنیت بالا و قابلیت نگهداری طولانی‌مدت را تضمین نماید. جداسازی لایه‌ها به گونه‌ای است که واحد هوش مصنوعی (AI Engine) به صورت مستقل از هسته وب فعالیت می‌کند.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 37,
+        "paragraph_index": 37,
+        "block_index": 37,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0023",
+      "section_id": "fb05dc75-086f-4fb2-9681-aba69cb4c30d",
+      "section_title": "لایه واسط کاربری (Frontend Application):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "لایه واسط کاربری (Frontend Application):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "طراحی شده با فریم‌ورک‌های واکنش‌گرا (React یا Vue.js)."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 40,
+        "paragraph_index": 40,
+        "block_index": 40,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0024",
+      "section_id": "fb05dc75-086f-4fb2-9681-aba69cb4c30d",
+      "section_title": "لایه واسط کاربری (Frontend Application):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "لایه واسط کاربری (Frontend Application):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "امکانات اختصاصی پزشکی: پنل نمایش تصویر (DICOM Viewer) که قابلیت‌های کلیدی مانند Windowing (تنظیم کنتراست)، Zoom، Pan و چرخش تصویر را برای بررسی دقیق‌تر رادیولوژیست فراهم می‌کند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 41,
+        "paragraph_index": 41,
+        "block_index": 41,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0025",
+      "section_id": "fb05dc75-086f-4fb2-9681-aba69cb4c30d",
+      "section_title": "لایه واسط کاربری (Frontend Application):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "لایه واسط کاربری (Frontend Application):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "پنل تأیید هوشمند (Feedback Loop): پس از پردازش مدل، پزشک می‌تواند باکس‌های قرمز تشخیص داده شده را مشاهده کند. در صورت نیاز به اصلاح (مثلاً اگر شکستگی تشخیص داده نشده یا به اشتباه تشخیص داده شده)، پزشک می‌تواند با ابزارهای تعاملی، باکس‌ها را حذف یا اضافه کند تا داده‌های ارزشمند برای بازآموزی (Retraining) مدل جمع‌آوری شود."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 42,
+        "paragraph_index": 42,
+        "block_index": 42,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0026",
+      "section_id": "11940bf0-551a-4f14-a0c4-fbfd1fbe6b90",
+      "section_title": "لایه سرویس‌های مدیریت مرکزی (Backend API):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "لایه سرویس‌های مدیریت مرکزی (Backend API):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "وظیفه مدیریت منطقِ کسب‌وکار (Business Logic)، احراز هویت (Authentication) و مدیریت سطوح دسترسی (RBAC) را بر عهده دارد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 44,
+        "paragraph_index": 44,
+        "block_index": 44,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0027",
+      "section_id": "11940bf0-551a-4f14-a0c4-fbfd1fbe6b90",
+      "section_title": "لایه سرویس‌های مدیریت مرکزی (Backend API):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "لایه سرویس‌های مدیریت مرکزی (Backend API):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "استفاده از پروتکل RESTful API برای برقراری ارتباط امن میان مرورگر پزشک و سرورهای پردازشی."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 45,
+        "paragraph_index": 45,
+        "block_index": 45,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0028",
+      "section_id": "11940bf0-551a-4f14-a0c4-fbfd1fbe6b90",
+      "section_title": "لایه سرویس‌های مدیریت مرکزی (Backend API):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "لایه سرویس‌های مدیریت مرکزی (Backend API):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "اعتبارسنجی تمامی فایل‌های ورودی و اطمینان از سلامت داده‌های دریافتی پیش از ارسال به بخش تحلیل هوش مصنوعی."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 46,
+        "paragraph_index": 46,
+        "block_index": 46,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0029",
+      "section_id": "78bdcc6d-ea9b-4f61-b208-a6f95a57e206",
+      "section_title": "واحد پردازش هوش مصنوعی (AI Inference Service):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "واحد پردازش هوش مصنوعی (AI Inference Service):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "این لایه به صورت یک موتور پردازشی (Inference Engine) مستقل فعالیت می‌کند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 48,
+        "paragraph_index": 48,
+        "block_index": 48,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0030",
+      "section_id": "78bdcc6d-ea9b-4f61-b208-a6f95a57e206",
+      "section_title": "واحد پردازش هوش مصنوعی (AI Inference Service):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "واحد پردازش هوش مصنوعی (AI Inference Service):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مدل هوش مصنوعی پس از بارگذاریِ تصویر، ناحیه آسیب‌دیده را تحلیل کرده و مختصات (X, Y, Width, Height) مربوط به شکستگی را به همراه نرخ اطمینان (Confidence Score) بازمی‌گرداند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 49,
+        "paragraph_index": 49,
+        "block_index": 49,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0031",
+      "section_id": "78bdcc6d-ea9b-4f61-b208-a6f95a57e206",
+      "section_title": "واحد پردازش هوش مصنوعی (AI Inference Service):",
+      "section_level": 1,
+      "slide_type": "bullet",
+      "title": "واحد پردازش هوش مصنوعی (AI Inference Service):",
+      "content": {
+        "text": "",
+        "bullets": [
+          "خروجی بصری به صورت یک Bounding Box قرمز رنگ (Overlay) روی تصویر اصلی رادیولوژی توسط Frontend ترسیم می‌شود تا جلب‌توجه فوری برای پزشک ایجاد گردد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 50,
+        "paragraph_index": 50,
+        "block_index": 50,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0032",
+      "section_id": "20613ef1-5fb0-4a64-a668-cc4bb409fa37",
+      "section_title": "2-4. استراتژی ذخیره‌سازی و مدیریت داده",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-4. استراتژی ذخیره‌سازی و مدیریت داده",
+      "content": {
+        "text": "",
+        "bullets": [
+          "پایگاه داده رابطه‌ای (SQL Database): برای ذخیره ساختاریافته داده‌های پرونده‌های بیماران، اطلاعات پزشکان، لاگ‌های تغییرات و متادیتای مربوط به هر تست."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 52,
+        "paragraph_index": 52,
+        "block_index": 52,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0033",
+      "section_id": "20613ef1-5fb0-4a64-a668-cc4bb409fa37",
+      "section_title": "2-4. استراتژی ذخیره‌سازی و مدیریت داده",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-4. استراتژی ذخیره‌سازی و مدیریت داده",
+      "content": {
+        "text": "",
+        "bullets": [
+          "ذخیره‌سازی تصاویر (DICOM Storage): بهره‌گیری از یک سیستم مدیریت فایل ایمن برای نگهداری تصاویر در فرمت اصلی (DICOM) جهت حفظ تمامی جزئیات فنی تصویر، همراه با نسخه‌های کوچک‌شده برای نمایش سریع در وب."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 53,
+        "paragraph_index": 53,
+        "block_index": 53,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0034",
+      "section_id": "07cdac4c-b016-4ac3-b697-471c4a712765",
+      "section_title": "3-4. راهکارهای استقرار (Deployment Scenarios)",
+      "section_level": 2,
+      "slide_type": "text",
+      "title": "3-4. راهکارهای استقرار (Deployment Scenarios)",
+      "content": {
+        "text": "برای پاسخگویی به نیازهای مختلف مراکز درمانی، معماری سامانه در دو سناریو قابل‌اجراست:",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 55,
+        "paragraph_index": 55,
+        "block_index": 55,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0035",
+      "section_id": "07cdac4c-b016-4ac3-b697-471c4a712765",
+      "section_title": "3-4. راهکارهای استقرار (Deployment Scenarios)",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "3-4. راهکارهای استقرار (Deployment Scenarios)",
+      "content": {
+        "text": "",
+        "bullets": [
+          "استقرار درون‌سازمانی (On-Premise): مناسب برای بیمارستان‌هایی که طبق قوانین حریم خصوصی، اجازه خروج داده‌های بیماران از شبکه داخلی را ندارند. در این روش، کل سامانه (شامل دیتابیس و مدل هوش مصنوعی) بر روی سرورهای داخلی بیمارستان (Local GPU Servers) مستقر می‌شود."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 56,
+        "paragraph_index": 56,
+        "block_index": 56,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0036",
+      "section_id": "07cdac4c-b016-4ac3-b697-471c4a712765",
+      "section_title": "3-4. راهکارهای استقرار (Deployment Scenarios)",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "3-4. راهکارهای استقرار (Deployment Scenarios)",
+      "content": {
+        "text": "",
+        "bullets": [
+          "استقرار ابری (Cloud Infrastructure): برای مراکزی که از بسترهای ابری خصوصی یا عمومی استفاده می‌کنند. در این حالت با استفاده از فناوری Containerization (Docker & Kubernetes)، سامانه قابلیت مقیاس‌پذیری خودکار (Auto-scaling) را پیدا می‌کند؛ به این معنا که با افزایش تعداد درخواست‌ها، منابع پردازشی به صورت هوشمند مدیریت می‌شود تا سرعت پاسخ‌دهی افت نکند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 57,
+        "paragraph_index": 57,
+        "block_index": 57,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0037",
+      "section_id": "cec9759c-9713-482a-a977-f77ba90e7589",
+      "section_title": "4-4. الزامات امنیتی و استانداردهای بالینی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "4-4. الزامات امنیتی و استانداردهای بالینی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "Audit Trail: تمامی عملیات‌ها (از بارگذاری تصویر تا تأیید نهایی پزشک) در لاگ‌های سیستم ثبت می‌شوند تا در صورت نیاز به بررسی‌های حقوقی یا پزشکی، قابل رهگیری باشند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 59,
+        "paragraph_index": 59,
+        "block_index": 59,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0038",
+      "section_id": "cec9759c-9713-482a-a977-f77ba90e7589",
+      "section_title": "4-4. الزامات امنیتی و استانداردهای بالینی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "4-4. الزامات امنیتی و استانداردهای بالینی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "Data De-identification: پیش از هرگونه استفاده آموزشی یا آماری از تصاویر، اطلاعات هویتی بیمار به صورت خودکار از متادیتای DICOM حذف می‌شود."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 60,
+        "paragraph_index": 60,
+        "block_index": 60,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0039",
+      "section_id": "cec9759c-9713-482a-a977-f77ba90e7589",
+      "section_title": "4-4. الزامات امنیتی و استانداردهای بالینی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "4-4. الزامات امنیتی و استانداردهای بالینی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "Encrypted Communication: تمامی تبادلات داده میان سرور و کلاینت توسط پروتکل‌های رمزنگاری پیشرفته (TLS 1.3) محافظت می‌گردد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 61,
+        "paragraph_index": 61,
+        "block_index": 61,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0040",
+      "section_id": "db793a72-c613-4242-9344-9d32096d0f22",
+      "section_title": "5. برنامه زمان‌بندی (Gantt Chart)",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "5. برنامه زمان‌بندی (Gantt Chart)",
+      "content": {
+        "text": "این پروژه در ۵ فاز متوالی تعریف شده است. برآورد زمانی برای هر فاز با فرض فعالیت یک تیم تخصصی (هوش مصنوعی، وب و ناظر پزشکی) در نظر گرفته شده است.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 63,
+        "paragraph_index": 63,
+        "block_index": 63,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0041",
+      "section_id": "db793a72-c613-4242-9344-9d32096d0f22",
+      "section_title": "5. برنامه زمان‌بندی (Gantt Chart)",
+      "section_level": 1,
+      "slide_type": "table",
+      "title": "5. برنامه زمان‌بندی (Gantt Chart)",
+      "content": {
+        "text": "",
+        "bullets": [],
+        "image": null,
+        "table": {
+          "caption": "جدول 1- فازهای اجرایی پروژه",
+          "headers": [
+            "فاز",
+            "عنوان فاز",
+            "شرح فعالیت",
+            "مدت زمان",
+            "مبلغ (تومان)"
+          ],
+          "rows": [
+            [
+              "۱",
+              "آماده‌سازی و مهندسی داده",
+              "جمع‌آوری، پاکسازی، استانداردسازی (DICOM) و برچسب‌گذاری تخصصی (Annotation) تحت نظارت رادیولوژیست",
+              "۱.۵ ماه",
+              "۶۰,۰۰۰,۰۰۰"
+            ],
+            [
+              "۲",
+              "توسعه و بهینه‌سازی مدل AI",
+              "ارزیابی پله‌ای مدل‌ها (YOLO/Transformers)، آموزش (Training) و استخراج مدل بهینه با دقت مطلوب",
+              "۲ ماه",
+              "۶۰,۰۰۰,۰۰۰"
+            ],
+            [
+              "۳",
+              "توسعه سامانه تحت وب (UI/Backend)",
+              "پیاده‌سازی پنل کاربری، APIها، سیستم مدیریت تصاویر و ابزار نمایش Bounding Box قرمز",
+              "۲ ماه",
+              "۶۰,۰۰۰,۰۰۰"
+            ],
+            [
+              "۴",
+              "یکپارچه‌سازی و تست بالینی",
+              "اتصال مدل به سامانه، تست‌های استرس، ارزیابی کیفیت باکس‌های قرمز توسط پزشک و رفع ایرادات احتمالی",
+              "۱ ماه",
+              "۶۰,۰۰۰,۰۰۰"
+            ],
+            [
+              "۵",
+              "استقرار و آموزش نهایی",
+              "استقرار در محیط مقصد (On-Premise یا Cloud)، تهیه مستندات فنی و آموزش کاربری برای تیم پزشکی",
+              "۰.۵ ماه",
+              "۶۰,۰۰۰,۰۰۰"
+            ],
+            [
+              "جمع",
+              "کل پروژه",
+              "-",
+              "۷ ماه",
+              "۳۰۰,۰۰۰,۰۰۰"
+            ]
+          ],
+          "row_count": 6,
+          "column_count": 5,
+          "header_count": 1,
+          "total_row_count": 7,
+          "table_data": {
+            "headers": [
+              "فاز",
+              "عنوان فاز",
+              "شرح فعالیت",
+              "مدت زمان",
+              "مبلغ (تومان)"
+            ],
+            "rows": [
+              [
+                "۱",
+                "آماده‌سازی و مهندسی داده",
+                "جمع‌آوری، پاکسازی، استانداردسازی (DICOM) و برچسب‌گذاری تخصصی (Annotation) تحت نظارت رادیولوژیست",
+                "۱.۵ ماه",
+                "۶۰,۰۰۰,۰۰۰"
+              ],
+              [
+                "۲",
+                "توسعه و بهینه‌سازی مدل AI",
+                "ارزیابی پله‌ای مدل‌ها (YOLO/Transformers)، آموزش (Training) و استخراج مدل بهینه با دقت مطلوب",
+                "۲ ماه",
+                "۶۰,۰۰۰,۰۰۰"
+              ],
+              [
+                "۳",
+                "توسعه سامانه تحت وب (UI/Backend)",
+                "پیاده‌سازی پنل کاربری، APIها، سیستم مدیریت تصاویر و ابزار نمایش Bounding Box قرمز",
+                "۲ ماه",
+                "۶۰,۰۰۰,۰۰۰"
+              ],
+              [
+                "۴",
+                "یکپارچه‌سازی و تست بالینی",
+                "اتصال مدل به سامانه، تست‌های استرس، ارزیابی کیفیت باکس‌های قرمز توسط پزشک و رفع ایرادات احتمالی",
+                "۱ ماه",
+                "۶۰,۰۰۰,۰۰۰"
+              ],
+              [
+                "۵",
+                "استقرار و آموزش نهایی",
+                "استقرار در محیط مقصد (On-Premise یا Cloud)، تهیه مستندات فنی و آموزش کاربری برای تیم پزشکی",
+                "۰.۵ ماه",
+                "۶۰,۰۰۰,۰۰۰"
+              ],
+              [
+                "جمع",
+                "کل پروژه",
+                "-",
+                "۷ ماه",
+                "۳۰۰,۰۰۰,۰۰۰"
+              ]
+            ],
+            "caption": "جدول 1- فازهای اجرایی پروژه",
+            "data_row_count": 6,
+            "header_count": 1,
+            "total_row_count": 7,
+            "column_count": 5
+          }
+        }
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 65,
+        "paragraph_index": null,
+        "block_index": 65,
+        "item_type": "table"
+      }
+    },
+    {
+      "slide_id": "slide_0042",
+      "section_id": "b95191c0-4e94-43dc-ad7a-75b728b17787",
+      "section_title": "توضیحات تکمیلی بر فازها:",
+      "section_level": 3,
+      "slide_type": "bullet",
+      "title": "توضیحات تکمیلی بر فازها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "فاز ۱ (داده): سنگ‌بنای پروژه است. کیفیت مدل مستقیماً به دقتِ «برچسب‌گذاری» در این مرحله بستگی دارد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 68,
+        "paragraph_index": 67,
+        "block_index": 68,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0043",
+      "section_id": "b95191c0-4e94-43dc-ad7a-75b728b17787",
+      "section_title": "توضیحات تکمیلی بر فازها:",
+      "section_level": 3,
+      "slide_type": "bullet",
+      "title": "توضیحات تکمیلی بر فازها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "فاز ۲ (هوش مصنوعی): شامل فرآیند آزمون و خطا (Iterative Benchmarking) برای رسیدن به دقت مورد تایید در تشخیص شکستگی است."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 69,
+        "paragraph_index": 68,
+        "block_index": 69,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0044",
+      "section_id": "b95191c0-4e94-43dc-ad7a-75b728b17787",
+      "section_title": "توضیحات تکمیلی بر فازها:",
+      "section_level": 3,
+      "slide_type": "bullet",
+      "title": "توضیحات تکمیلی بر فازها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "فاز ۳ (وب): تمرکز بر تجربه کاربری (UX) و سرعت نمایش تصاویر سنگین پزشکی."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 70,
+        "paragraph_index": 69,
+        "block_index": 70,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0045",
+      "section_id": "b95191c0-4e94-43dc-ad7a-75b728b17787",
+      "section_title": "توضیحات تکمیلی بر فازها:",
+      "section_level": 3,
+      "slide_type": "bullet",
+      "title": "توضیحات تکمیلی بر فازها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "فاز ۴ (یکپارچه‌سازی): تست واقعیِ سیستم در شرایطی که مدل روی تصاویر جدید (که قبلاً ندیده) باکس‌گذاری می‌کند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 71,
+        "paragraph_index": 70,
+        "block_index": 71,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0046",
+      "section_id": "b95191c0-4e94-43dc-ad7a-75b728b17787",
+      "section_title": "توضیحات تکمیلی بر فازها:",
+      "section_level": 3,
+      "slide_type": "bullet",
+      "title": "توضیحات تکمیلی بر فازها:",
+      "content": {
+        "text": "",
+        "bullets": [
+          "فاز ۵ (استقرار): در این مرحله، تنظیمات شبکه و امنیت (سخت‌افزار یا Cloud) نهایی می‌شود."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 72,
+        "paragraph_index": 71,
+        "block_index": 72,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0047",
+      "section_id": "d7d3cd75-3466-4d8a-9e43-a035a0e0c82f",
+      "section_title": "6. چالش‌ها و محدودیت‌ها",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "6. چالش‌ها و محدودیت‌ها",
+      "content": {
+        "text": "اجرای پروژه‌های هوش مصنوعی در محیط‌های درمانی با چالش‌های منحصربه‌فردی همراه است که شناسایی و مدیریت آن‌ها پیش‌نیاز موفقیت پروژه است.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 75,
+        "paragraph_index": 74,
+        "block_index": 75,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0048",
+      "section_id": "ea504352-512e-425a-812c-5d0f574820dc",
+      "section_title": "1-6. چالش‌های فنی و داده‌محور",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "1-6. چالش‌های فنی و داده‌محور",
+      "content": {
+        "text": "",
+        "bullets": [
+          "کیفیت و تنوع داده‌ها: تصاویر رادیولوژی ممکن است از دستگاه‌های مختلف (با رزولوشن‌ها و شرایط نوری متفاوت) تهیه شده باشند. حفظ دقت مدل در مواجهه با این تنوع، یک چالش اساسی است."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 77,
+        "paragraph_index": 76,
+        "block_index": 77,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0049",
+      "section_id": "ea504352-512e-425a-812c-5d0f574820dc",
+      "section_title": "1-6. چالش‌های فنی و داده‌محور",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "1-6. چالش‌های فنی و داده‌محور",
+      "content": {
+        "text": "",
+        "bullets": [
+          "تشخیص شکستگی‌های بسیار ظریف: در برخی موارد (مانند ترک‌های مویی یا شکستگی‌های پنهان)، کنتراست تصویر بسیار پایین است. چالش فنی ما در فاز ۲، بهینه‌سازی مدل برای تشخیص این موارد با حداقل نرخ “منفی کاذب” است."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 78,
+        "paragraph_index": 77,
+        "block_index": 78,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0050",
+      "section_id": "ea504352-512e-425a-812c-5d0f574820dc",
+      "section_title": "1-6. چالش‌های فنی و داده‌محور",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "1-6. چالش‌های فنی و داده‌محور",
+      "content": {
+        "text": "",
+        "bullets": [
+          "منابع پردازشی: مدل‌های دقیق هوش مصنوعی نیاز به منابع محاسباتی بالا (GPU) دارند. مدیریت توازن میان سرعت پاسخ‌دهی سامانه و کیفیت مدل، به‌ویژه در محیط‌های On-Premise که محدودیت سخت‌افزاری دارند، نیازمند بهینه‌سازی مداوم است."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 79,
+        "paragraph_index": 78,
+        "block_index": 79,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0051",
+      "section_id": "7df355a5-eb2a-49b5-91bb-19bfcf0e2c54",
+      "section_title": "2-6. چالش‌های عملیاتی و بالینی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-6. چالش‌های عملیاتی و بالینی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "نفوذ به جریان کاری پزشک (Workflow Integration): بزرگ‌ترین مانع در استفاده از ابزارهای هوش مصنوعی، پذیرش آن توسط کادر درمان است. ما با طراحی ابزار “Human-in-the-loop” تلاش می‌کنیم که این سیستم نه به عنوان یک جایگزین، بلکه به عنوان یک “دستیار هوشمند” عمل کند تا مقاومت در برابر تغییر کاهش یابد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 81,
+        "paragraph_index": 80,
+        "block_index": 81,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0052",
+      "section_id": "7df355a5-eb2a-49b5-91bb-19bfcf0e2c54",
+      "section_title": "2-6. چالش‌های عملیاتی و بالینی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-6. چالش‌های عملیاتی و بالینی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "وابستگی به بازخورد متخصص: دقت مدل در طول زمان نیاز به بازآموزی دارد. همکاری مستمر رادیولوژیست‌ها برای بررسی خروجی‌ها و اصلاح احتمالی آن‌ها برای بهبود مستمر مدل حیاتی است."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 82,
+        "paragraph_index": 81,
+        "block_index": 82,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0053",
+      "section_id": "6dbf2b65-b29f-4511-b114-a6305b71a98e",
+      "section_title": "3-6. ملاحظات اخلاقی و حریم خصوصی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "3-6. ملاحظات اخلاقی و حریم خصوصی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "محرمانگی داده‌های بیمار: کلیه تصاویر باید مطابق استانداردهای حفاظت از داده‌های سلامت (مانند HIPAA یا استانداردهای داخلی وزارت بهداشت) ناشناس‌سازی شوند. هیچ اطلاعات هویتی نباید در دیتابیس هوش مصنوعی ذخیره گردد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 84,
+        "paragraph_index": 83,
+        "block_index": 84,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0054",
+      "section_id": "6dbf2b65-b29f-4511-b114-a6305b71a98e",
+      "section_title": "3-6. ملاحظات اخلاقی و حریم خصوصی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "3-6. ملاحظات اخلاقی و حریم خصوصی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مسئولیت تشخیص: سیستم هوش مصنوعی صرفاً نقش “پیشنهاددهنده” را دارد و تصمیم نهایی و مسئولیت قانونی تشخیص بر عهده پزشک متخصص است. این اصل در تمامی مستندات و رابط کاربری سامانه لحاظ خواهد شد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 85,
+        "paragraph_index": 84,
+        "block_index": 85,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0055",
+      "section_id": "6dbf2b65-b29f-4511-b114-a6305b71a98e",
+      "section_title": "3-6. ملاحظات اخلاقی و حریم خصوصی",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "3-6. ملاحظات اخلاقی و حریم خصوصی",
+      "content": {
+        "text": "",
+        "bullets": [
+          "سوگیری در تشخیص: اطمینان از اینکه مدل بر روی داده‌های متنوع (از نظر سن، جنسیت و شرایط فیزیکی بیماران مختلف) آموزش دیده باشد تا از سوگیری در تشخیص جلوگیری شود."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 86,
+        "paragraph_index": 85,
+        "block_index": 86,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0056",
+      "section_id": "3f2c3556-ba5c-4184-a10b-7fd279f4a70c",
+      "section_title": "4-6. استراتژی‌های کاهش ریسک",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "4-6. استراتژی‌های کاهش ریسک",
+      "content": {
+        "text": "",
+        "bullets": [
+          "تست‌های پله‌ای: اجرای سیستم به صورت آزمایشی در یک بخش محدود قبل از عملیاتی کردن کامل."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 88,
+        "paragraph_index": 87,
+        "block_index": 88,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0057",
+      "section_id": "3f2c3556-ba5c-4184-a10b-7fd279f4a70c",
+      "section_title": "4-6. استراتژی‌های کاهش ریسک",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "4-6. استراتژی‌های کاهش ریسک",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مانیتورینگ مستمر: پیاده‌سازی سیستم هشدار در صورت کاهش عملکرد مدل در شرایط محیطی واقعی."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 89,
+        "paragraph_index": 88,
+        "block_index": 89,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0058",
+      "section_id": "3f2c3556-ba5c-4184-a10b-7fd279f4a70c",
+      "section_title": "4-6. استراتژی‌های کاهش ریسک",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "4-6. استراتژی‌های کاهش ریسک",
+      "content": {
+        "text": "",
+        "bullets": [
+          "شفافیت: ارائه “امتیاز اطمینان” به پزشک برای هر تشخیص؛ در مواردی که سیستم به خروجی خود اطمینان کافی ندارد، مستقیماً به پزشک اعلام می‌کند که باید بازبینی دقیق‌تری صورت گیرد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 90,
+        "paragraph_index": 89,
+        "block_index": 90,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0059",
+      "section_id": "605e6d65-aac3-4894-9384-419440a3314f",
+      "section_title": "7. خروجی نهایی و ارزش افزوده",
+      "section_level": 1,
+      "slide_type": "text",
+      "title": "7. خروجی نهایی و ارزش افزوده",
+      "content": {
+        "text": "در پایان این پروژه، مرکز درمانی به یک ابزارِ پیشرفته و اختصاصی دست خواهد یافت که هوش مصنوعی را به عنوان یک همکارِ هوشمند و خستگی‌ناپذیر در کنار رادیولوژیست قرار می‌دهد.",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 92,
+        "paragraph_index": 91,
+        "block_index": 92,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0060",
+      "section_id": "65c8c190-551c-4162-b010-dfcf972b768f",
+      "section_title": "1-7. ارزش‌های افزوده (Impacts)",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "1-7. ارزش‌های افزوده (Impacts)",
+      "content": {
+        "text": "",
+        "bullets": [
+          "افزایش سرعت در زمان‌های طلایی: با خودکارسازیِ تشخیصِ اولیه، زمانِ رسیدگی به بیماران در اورژانس کاهش می‌یابد که می‌تواند مستقیماً بر کیفیت درمان و نجات جان بیماران در شرایط حاد تأثیرگذار باشد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 94,
+        "paragraph_index": 93,
+        "block_index": 94,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0061",
+      "section_id": "65c8c190-551c-4162-b010-dfcf972b768f",
+      "section_title": "1-7. ارزش‌های افزوده (Impacts)",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "1-7. ارزش‌های افزوده (Impacts)",
+      "content": {
+        "text": "",
+        "bullets": [
+          "کاهش خطای انسانی: سیستم به عنوان “چشم دوم” عمل کرده و ریسکِ نادیده گرفتن شکستگی‌های ظریف (که ممکن است ناشی از خستگی یا حجم بالای کاری رادیولوژیست باشد) را به حداقل می‌رساند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 95,
+        "paragraph_index": 94,
+        "block_index": 95,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0062",
+      "section_id": "65c8c190-551c-4162-b010-dfcf972b768f",
+      "section_title": "1-7. ارزش‌های افزوده (Impacts)",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "1-7. ارزش‌های افزوده (Impacts)",
+      "content": {
+        "text": "",
+        "bullets": [
+          "پشتیبانی از آموزش و پژوهش: آرشیو تصاویرِ برچسب‌گذاری شده و تایید شده توسط پزشکان، به یک بانک داده‌ (Dataset) ارزشمند برای آموزش رزیدنت‌ها و انجام پژوهش‌های آتی در حوزه ارتوپدی و تصویربرداری تبدیل خواهد شد."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 96,
+        "paragraph_index": 95,
+        "block_index": 96,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0063",
+      "section_id": "65c8c190-551c-4162-b010-dfcf972b768f",
+      "section_title": "1-7. ارزش‌های افزوده (Impacts)",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "1-7. ارزش‌های افزوده (Impacts)",
+      "content": {
+        "text": "",
+        "bullets": [
+          "بهره‌وری عملیاتی: کاهش وابستگی به حضور فیزیکی متخصص در تمام ساعات شبانه‌روز برای اسکن‌های اولیه، به ویژه در نوبت‌های کاریِ شبانه."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 97,
+        "paragraph_index": 96,
+        "block_index": 97,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0064",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "text",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "در پایان فاز ۵، موارد زیر به کارفرما تحویل داده خواهد شد:",
+        "bullets": [],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 99,
+        "paragraph_index": 98,
+        "block_index": 99,
+        "item_type": "text"
+      }
+    },
+    {
+      "slide_id": "slide_0065",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "سامانه نرم‌افزاری عملیاتی:"
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 100,
+        "paragraph_index": 99,
+        "block_index": 100,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0066",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "نصب و راه‌اندازی کامل پلتفرم تحت وب (شامل Backend و Frontend) در محیط سرور بیمارستان یا بستر ابری."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 101,
+        "paragraph_index": 100,
+        "block_index": 101,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0067",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "قابلیتِ بارگذاری تصاویر، تحلیل توسط AI، نمایش شکستگی‌ها با Bounding Box قرمز و ثبت گزارش."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 102,
+        "paragraph_index": 101,
+        "block_index": 102,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0068",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مدل هوش مصنوعی نهایی:"
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 103,
+        "paragraph_index": 102,
+        "block_index": 103,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0069",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مدلِ آموزش‌دیده (Trained Model) با دقت و بازخوانی (Recall) بهینه شده برای تصاویر رادیولوژی."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 104,
+        "paragraph_index": 103,
+        "block_index": 104,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0070",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مستندات فنی مربوط به پارامترهای مدل و راهنمای استقرار مجدد آن."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 105,
+        "paragraph_index": 104,
+        "block_index": 105,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0071",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "بانک داده‌های استاندارد شده:"
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 106,
+        "paragraph_index": 105,
+        "block_index": 106,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0072",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "تحویل مجموعه تصاویرِ تست و آموزشِ استفاده شده (نسخه anonymized و استاندارد شده) جهت استفاده‌های آتی مرکز."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 107,
+        "paragraph_index": 106,
+        "block_index": 107,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0073",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مستندات و آموزش‌ها:"
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 108,
+        "paragraph_index": 107,
+        "block_index": 108,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0074",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "کتابچه راهنمای کاربری (User Manual) برای پزشکان و رادیولوژیست‌ها."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 109,
+        "paragraph_index": 108,
+        "block_index": 109,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0075",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "مستندات فنیِ معماری سیستم برای تیم IT مرکز درمانی."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 110,
+        "paragraph_index": 109,
+        "block_index": 110,
+        "item_type": "bullet"
+      }
+    },
+    {
+      "slide_id": "slide_0076",
+      "section_id": "2b706f8f-523d-4e24-92f1-7da2d88660b1",
+      "section_title": "2-7. خروجی‌های نهایی پروژه",
+      "section_level": 2,
+      "slide_type": "bullet",
+      "title": "2-7. خروجی‌های نهایی پروژه",
+      "content": {
+        "text": "",
+        "bullets": [
+          "گزارش نهاییِ ارزیابیِ عملکرد سیستم (Precision/Recall Report) که دقت واقعی مدل در محیط واقعی را ثابت می‌کند."
+        ],
+        "image": null,
+        "table": null
+      },
+      "source_ref": {
+        "canonical_source": "normalized_items",
+        "order_index": 111,
+        "paragraph_index": 110,
+        "block_index": 111,
+        "item_type": "bullet"
+      }
+    }
+  ],
+  "meta": {
+    "source_file": "stage2_output.json",
+    "generated_by": "rule_based_stage3_transformer",
+    "slide_count": 76
+  }
+}
